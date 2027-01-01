@@ -47,7 +47,7 @@ class CryptoApplication : Application() {
 
 class AppContainer(context: Context) {
     private val db = AppDatabase.getInstance(context)
-    val repository = CryptoRepository(createApi(), db.alertDao())
+    val repository = CryptoRepository(createApi(), db.alertDao(), db.favoriteDao())
 
     private fun createApi(): CryptoApi = Retrofit.Builder()
         .baseUrl("https://api.coingecko.com/api/v3/")
