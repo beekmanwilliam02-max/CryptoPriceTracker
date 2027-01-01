@@ -91,6 +91,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun CryptoTrackerApp(vm: MainViewModel) {
     val detail by vm.detail.collectAsState()
